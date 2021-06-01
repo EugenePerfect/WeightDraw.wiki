@@ -1,7 +1,7 @@
 This is simple page to track weight loss and drawing a graph.
 
 Example:
-(add screenshot)
+![Screenshot](https://i114.fastpic.ru/big/2021/0601/f2/57fe0e87cabb09f858ff1b013166dbf2.png)
 
 Todo:
 1. Add English and Ukrainian language
